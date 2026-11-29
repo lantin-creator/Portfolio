@@ -26,11 +26,10 @@ const App = () => {
           <span className="cursor" id="cursor" style={{animation: isStarted ? 'blink 0.7s step-end infinite' : 'none',}}>|</span>
         </div>
         <div className="Maintext">
-          Фронтенд-разработчик с уверенным знанием JavaScript, React и TypeScript.  
-    Разрабатываю адаптивные веб-приложения, работаю с Git и GitHub, использую Vite и npm.  
-    Изучаю бэкенд: Node.js, Express, Supabase, Prisma, SQL/NoSQL.  
-    В планах — углубление в API, JWT-авторизацию и Redis.  
-    Открыт к позициям фронтенд или фуллстек-разработчика с возможностью роста в бэкенд.
+          Фронтенд и fullstack-разработчик: JavaScript, TypeScript, React, Node.js.
+          Делаю веб-приложения с авторизацией, личным кабинетом, балансом и заказами — от интерфейса до API и базы данных (Express, Prisma, PostgreSQL, Supabase).
+          Работаю с Git и GitHub, Vite, JWT, Zod.
+          Открыт к позициям junior frontend или fullstack-разработчика.
         </div>
         <Btn />
       </div>

@@ -9,23 +9,22 @@ const Work = () => {
         nameClass="Work1"
         name="Пиццерия"
         textClass="Pizzeriatext"
-        text={`Адаптивный сайт пиццерии с авторизацией, регистрацией и личным кабинетом.
-Данные пользователя подтягиваются из базы данных Supabase после входа.
-Реализован на React и JavaScript.
-В планах — корзина на Supabase с сохранением заказа до оформления и последнего заказа.
-Код доступен в репозитории на GitHub.`}
+        text={`Fullstack-сайт пиццерии: вход через Supabase, личный кабинет, меню из БД, серверная корзина, кошелёк, промокоды и повтор последнего заказа.
+Заказ оформляется одной транзакцией в PostgreSQL, данные защищены политиками RLS.
+React, Express, Prisma, Supabase.
+Код и документация на GitHub.`}
         href="https://github.com/lantin-creator/Pizzeria"
         photos={FOTO_PIZZERIA}
       />
 
       <WorkComponent
         nameClass="Work2"
-        name="ВПН"
+        name="RVPN"
         textClass="Pizzeriatext"
-        text={`Лендинг, свёрстанный на React с JS для "Покупки" подписки.
-В планах — добавить авторизацию с JWT, подключить базу данных Prisma
-и сделать сохранение информации и возможность просмотра информации о подписке/трафике/устройсвтах в аккаунте.
-Код доступен в репозитории на GitHub.`}
+        text={`Fullstack-сервис VPN-подписок (демо): регистрация и вход на JWT, личный кабинет, баланс, резервирование и оплата тарифов, VPN-ключи.
+Пополнение защищено idempotency-ключом, оплата выполняется в транзакциях БД.
+React, TypeScript, Express, Prisma, PostgreSQL.
+Код и документация на GitHub.`}
         href="https://github.com/lantin-creator/VPN"
         photos={FOTO_VPN}
       />

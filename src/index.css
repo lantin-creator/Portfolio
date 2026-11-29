@@ -158,7 +158,7 @@ background: #DBDBDB;
 cursor: pointer;
 }
 .fototg{
-    background-image: url('./assets/tg.png');
+    background-image: url('./assets/tg.webp');
     width: 43px;
     height: 43px;
     background-size: cover;
@@ -167,7 +167,7 @@ cursor: pointer;
     margin-top: 16px;
 }
 .fotogithub{
-    background-image: url('./assets/github.png');
+    background-image: url('./assets/github.webp');
     width: 43px;
     height: 43px;
     background-size: cover;
@@ -176,7 +176,7 @@ cursor: pointer;
     margin-top: 18px;
 }
 .fotomail{
-    background-image: url('./assets/mail.png');
+    background-image: url('./assets/mail.webp');
     width: 43px;
     height: 43px;
     background-size: cover;
@@ -185,7 +185,7 @@ cursor: pointer;
     margin-top: 18px;
 }
 .fotonumber{
-    background-image: url('./assets/telephone.png');
+    background-image: url('./assets/telephone.webp');
     width: 43px;
     height: 43px;
     background-size: cover;
@@ -263,13 +263,13 @@ color: #F5F5F5;
     margin-left: 27px;
 }
 .MainSkill1{
-    background-image: url('./assets/js.png');
+    background-image: url('./assets/js.webp');
 }
 .MainSkill2{
-    background-image: url('./assets/react.png');
+    background-image: url('./assets/react.webp');
 }
 .MainSkill3{
-    background-image: url('./assets/typescript.png');
+    background-image: url('./assets/typescript.webp');
 }
 .Mainstek{
 position: absolute;
@@ -300,13 +300,13 @@ margin-top: 60px;
     margin-left: 27px;
 }
 .SecondarySkill1{
-    background-image: url('./assets/git.png');
+    background-image: url('./assets/git.webp');
 }
 .SecondarySkill2{
-    background-image: url('./assets/github.png');
+    background-image: url('./assets/github.webp');
 }
 .SecondarySkill3{
-    background-image: url('./assets/node.png');
+    background-image: url('./assets/node.webp');
 }
 .Secondarystek{
 position: absolute;
